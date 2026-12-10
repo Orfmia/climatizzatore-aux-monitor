@@ -64,8 +64,8 @@
 // ============================================================================
 
 // --- Access Point WiFi ---
-const char *AP_SSID     = "TecnoService-AUX-AC-Monitor";
-const char *AP_PASSWORD = "TecnoService";   // almeno 8 caratteri, oppure "" per rete aperta
+const char *AP_SSID     = "AUX-AC-Monitor";
+const char *AP_PASSWORD = "";   // almeno 8 caratteri, oppure "" per rete aperta
 
 // --- Debug via Monitor Seriale USB ---
 // 0 = solo eventi principali (avvio, connessione/disconnessione, errori)

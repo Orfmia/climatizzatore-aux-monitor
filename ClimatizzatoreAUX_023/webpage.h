@@ -17,7 +17,7 @@ const char INDEX_HTML[] PROGMEM = R"HTML(
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TecnoserviceClima - Log AC AUX</title>
+<title>BepiMian - Log AC AUX</title>
 <style>
   :root{
     /* Tema chiaro, alto contrasto: pensato per essere letto all'aperto /
@@ -124,7 +124,7 @@ const char INDEX_HTML[] PROGMEM = R"HTML(
 <body>
 
   <header>
-    <h1>TecnoserviceClima - Log AC AUX</h1>
+    <h1BepiMian - Log AC AUX</h1>
     <span id="connBadge" class="badge off"><span class="dot"></span>offline</span>
   </header>
 

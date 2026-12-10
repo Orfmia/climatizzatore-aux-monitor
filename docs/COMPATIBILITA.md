@@ -1,0 +1,58 @@
+# Condizionatori compatibili
+
+Elenco ripreso dal progetto [esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) di GrKoR. Le prove si riferiscono a quel componente (`aux_ac`), **non necessariamente a questo sketch**.
+
+## Testati e compatibili
+
+- ANDE (modelli: AND-12/FA+, AND-AMWM-H12(JA) / AND-AM2-H18/4DR3)
+- Argo (modelli: Greenstyle 9000, Greenstyle 12000, Greenstyle 18000)
+- Arielli (modelli: ASW-H09B4/FGR3DI-EU)
+- AUX (modelli: ALLD-H18/4R1C / AL-H18/4R1C(U), ALMD-H48/5DR2 / AL-H48/5DR2(U), ALMD-H24/4DR2A / AL-H24/4DR2A(U), AMWM-H07/4R1 multisplit, AMWM-H07/4R2(J) multisplit, AMWM-H12/4R2(J) multisplit, AMWM-H12/4R3 multisplit, ASM-H12LL, ASM-H24LD, ASW-12A3INV/SS, ASW-H07A4/DE-R1DI, ASW-H07A4/FP-R1DI, ASW-H07A4/JD-R1, ASW-H09A4/FP-R1DI, ASW-H09A4/LK-700R1, ASW-H09A4/LK-700R1DI, ASW-H09B4/LK-700R1, ASW-H09B7A4, ASW-H12A4/FAR1, ASW-H12A4/HA-R2DI, ASW-H12A4/JD-R2DI, ASW-H12B4/JD-R2DI, ASW-H12C5A4/CAR3DI-B8-5, ASW-H12C5C4/JER3DI-B8-2, ASW-H12C5C4/JOR3DI-B8, ASW-H12U3/JIR1DI-US, ASW-H18A4/QH-R1DI / AS-H18A4/QH-R1DI, ASW-H18A4⁄BA-R2DI, ASW-H18E3A4, AUX-07JO/I / AUX-M3-21LCLH multisplit, AUX-09CAA/I / ASW-H09A4/CAR3DI-C3, AUX-12JO/I / AUX-M3-21LCLH multisplit, AUX-12F3H, AUX-18QC/I / AUX-18QC/O, AWM-09G1V4-X, HA-18000BTU, KFR-26GW/BpHRB+3, KFR-26GW/BpQYA2+2R3, KFR-26GW/BpQYD2+2R3, KFR-26GW/BpR3QYA1+1, KFR-26GW/BpR3QYD1+1, KFR-26GW/BpR3QYQ1+1, KFR-26GW/BpR3QYQ2+2, KFR-35GW/BpQYA1+1R3, KFR-35GW/BpQYA2+2R3, KFR-35GW/BpQYD1+1R3, KFR-35GW/BpQYD2+2R3, KFR-35GW/BpR3QYQ1+1, KFR-35GW/BpR3QYQ2+2 (vedi https://github.com/GrKoR/esphome_aux_ac_component/issues/71 per maggiori dettagli su Aegean Sea [爱琴海] AUX family AC connection, QG-12000BTU)
+- Ballu (modelli: BLC_CF/in-60HN1 / BLC_O/out-60HN1, Orbis BPAC-08 OR/N6, BSUI/in-09HN8 / BSUI/out-09HN8, BSUI/in-12HN8 / BSUI/out-12HN8, BSUI/in-18HN8 / BSUI/out-18HN8, BSW/in-09HN1 / BSW/out-09HN1, BSW/in-12HN1 / BSW/out-12HN1, BSW/in-18HN1 / BSW/out-18HN1)
+- Baymak (modelli: Elegant Plus 9, Elegant Plus 12)
+- Baxi (modelli: JSGNW25, JSGNW35)
+- Centek (modelli: CT-65A09, CT-65A12, CT-65EDC07, CT-65F09, CT-65F12, CT-65FDC07, CT-65FDC09, CT-65J09, CT-65J12, CT-65J24, CT-65K07, CT-65Q09, CT-65Q12, CT-65RDC07, CT-65RDC09, CT-65RDC12, CT-65SDC07, CT-65SDC09, CT-65SDC18, CT-65U13, CT-65U18, CT-65V12, CT-65V24, CT-65X12, CT-65Z10, CT-65Z18)
+- Costway (modelli: FP10318US-22WH, FP10524US-22WH, FP10898US, FP10895US, FP10412US-22WH)
+- Dimstal (modello: SMND-QC-12-J-Smart ECO)
+- Electrolux (modelli: EACS/I-07HSK/N3, EACS/I-09HIX-BLACK/N8)
+- Elgin (modelli: HIFI09C2WA / HIFE09C2CA, HJFI12C2WB, HWFI09B2IA / HWFE09B2NA, HWFI30B2IA / HWFE30B2NA)
+- Energolux (modelli: SAS07L2-A, SAS07L4-A, SAS07M2-AI, SAS09B3-A, SAS09L4-A, SAS09Z4-AI, SAS09Z6-AI, SAS12BN1-AI, SAS18Z4-AI)
+- Family Line (modelli: PREMIUM 12 + WIFI)
+- Fujico (modelli: ACF-I07AHRDN1)
+- Hyundai (modelli: H-AR16-07H, H-AR21-07H, H-AR21-09H)
+- iClima (modelli: ICI-09A/IUI-09A)
+- Idea (modelli: ISR-12HR-SA7-DN1 ION)
+- IGC (modelli: RAK-07NH multysplit, RAS-07AX/RAC-07AX, RAS-V09N2X/RAC-V09N2X, RAS-V12NQR/RAC-V12NQR)
+- IKON (modelli: ASW-H12C5C4/HCR3DI-B8)
+- Ishimatsu (modelli: AVK-07I, AVK-09I)
+- Loriot (modelli: LAC-09AS)
+- Mirage (modelli: EWC121E - CWC121E)
+- Osaka (modelli: STVP-12HH3)
+- Quadro (modelli: AC-35 CH-FY Bio)
+- RCool (modelli: GRA12B0-KSZKLM641)
+- Rinnai (modelli: RINV25RC)
+- Roda (modelli: RS-AL09F, RS-AL12F, RS-AL24F)
+- Rovex (modelli: RS-07ALS1, RS-09ALS1, RS-12ALS1)
+- Royal Clima (modelli: CO-D 18HNI/CO-E 18HNI, CO-D 24HNI/CO-E 24HNI, RC-VNR29HN, RC-RNC28HN, RCI-SA30HN)
+- RVX (modelli: RS-12ALS)
+- Samurai (modelli: SMA-07HRN1 ION, SMA-09HRN1 ION)
+- Scarlett (modelli: RRI-09-MPI)
+- Smart air (modelli: FLAME F-09-IAQ/Y24)
+- Snow leopard (modelli: SL-88SDC07, SL-88SDC09)
+- SEVRA (modelli: SEV-09JO)
+- Subtropic (modelli: SUB/in-07HN1 / SUB/out-07HN1, SUB/in-09HN1 / SUB/out-09HN1, SUB/in-12HN1 / SUB/out-12HN1)
+- Tesla (modelli: TA27FFUL-0932IA, TA35FFML-12410M)
+- Tornado (modelli: ISKA-INV-12 X WIFI EU)
+- TOYOTOMI (modelli: SONZAI THN/THG-A35SZ)
+- Vertex (modelli: Falcon-18A)
+- VORTEX (modelli: VAI-A 1219F JMRV, VAI1220JPMRBW)
+- VOX (modelli: IJO09-SC4D, IVA5-12JR1)
+- Xigma (modelli: XG-SJ56RHA-IDU)
+- Zephir (modelli: ZEL 12000BTU)
+- Бирюса (modelli: B-07DPR/B-07DPQ, B-09FIR/B-09FIQ)
+
+## Testati e NON compatibili
+
+
+- Kentatsu (modello: KSGMA26HFAN1)
+- Royal Clima (modello: RCI-PF40HN)

@@ -36,7 +36,7 @@ Uno strumento diagnostico che si collega alla porta USB (in realtà una seriale)
 ## Uso
 1. Collega il dispositivo al posto della chiavetta WiFi originale, preferibilmente a climatizzatore spento.
 2. Accendi il climatizzatore.
-3. Collegati alla rete WiFi `TecnoService-AUX-AC-Monitor`, password `TecnoService`.
+3. Collegati alla rete WiFi `AUX-AC-Monitor`, password `` / nessuna.
 4. Apri il browser su `http://192.168.4.1`.
 
 La pagina mostra i dati in tempo reale, il grafico storico (un campione al minuto, 24 ore, scaricabile in CSV) e la diagnostica con i pacchetti grezzi. Lo storico è in RAM: si perde togliendo l'alimentazione. Alcuni byte del protocollo non sono ancora decodificati.

@@ -49,6 +49,37 @@
  *  - HardwareSerial (Serial2)
  *
  * =====================================================================================
+ * ESP32-EnergyLogger - Logger Energetico ESP32 - PZEM004T
+ * Copyright (C) 2026 Giuseppe Mian
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <https://gnu.org>.
+ * -------------------------------------------------------------------------------------
+ * Questo programma è software libero: puoi ridistribuirlo e/o modificarlo
+ * secondo i termini della GNU General Public License pubblicata dalla
+ * Free Software Foundation, nella versione 3 della licenza o (a tua scelta)
+ * qualsiasi versione successiva.
+ *
+ * Questo programma è distribuito nella speranza che sia utile,
+ * ma SENZA ALCUNA GARANZIA; senza neppure la garanzia implicita di
+ * COMMERCIABILITÀ o IDONEITÀ PER UN PARTICOLARE SCOPO. Vedi la
+ * GNU General Public License per maggiori dettagli.
+ *
+ * Dovresti aver ricevuto una copia della GNU General Public License
+ * insieme a questo programma. In caso contrario, vedi <https://gnu.org>.
+ *
+ * Nota: questa è una traduzione non ufficiale a scopo informativo;
+ * per i termini legalmente vincolanti fare riferimento al testo originale in inglese.
  */
 
 #include <WiFi.h>

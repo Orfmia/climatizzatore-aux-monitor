@@ -46,6 +46,6 @@ La pagina mostra i dati in tempo reale, il grafico storico (un campione al minut
 - [Condizionatori compatibili](docs/COMPATIBILITA.md)
 
 ## Crediti e licenza
-Reimplementazione di Bepi Mian © 2026, basata sullo studio del protocollo di [esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) di GrKoR (GPL-3.0). Questo progetto è distribuito con licenza GPL-3.0.
+Reimplementazione di Bepi Mian © 2026, basata sullo studio del protocollo di [esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) di GrKoR (GPL-3.0). Questo progetto è distribuito con licenza **GNU General Public License v3.0 (GPL-3.0)** – vedi il file [LICENSE](https://github.com/Orfmia/ESP32-EnergyLogger/blob/main/LICENSE) o il testo ufficiale su [gnu.org](https://www.gnu.org/licenses/gpl-3.0.html).  
 
 Alcune immagini nella presentazione appartengono ai rispettivi autori (tra cui [RandomNerdTutorials](https://randomnerdtutorials.com) e [mischianti.org](https://www.mischianti.org)) e non sono coperte dalla licenza del progetto.
